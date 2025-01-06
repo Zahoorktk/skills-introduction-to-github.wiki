@@ -1,17 +1,3 @@
-<html>
-<body>
-<!--StartFragment-->
-  |   |   |  
--- | -- | -- | --
-Home Objectives Programs Detail Departments Benificiary Detail Stackholders Contact Us Area of Intrest
-
-<!--EndFragment-->
-</body>
-</html>
-Social Protection Reforms Unit Planning and Dvelopment
-Khyber Pakhunkhwa
-			
-[Home](http://localhost/cppr/index.php) [Objectives](http://localhost/cppr/#) [Programs Detail ](http://localhost/cppr/prog.php)[Departments](http://localhost/cppr/#) [Benificiary Detail ](http://localhost/cppr/login.php)[Stackholders](http://localhost/cppr/#) [Contact Us ](http://localhost/cppr/#)[Area of Intrest](http://localhost/cppr/#)
 1. Background
 
 The government of Khyber Pakhtunkhwa aims to consolidate various socio-economic registries for social protection into a unified system to improve the efficiency and effectiveness of social protection programs under the overall framework of KP’s social protection policy and the recently developed strategy. Currently, multiple databases for various social protection schemes exist, each catering to different social protection programs, but they operate in isolation with limited interoperability. This project seeks to map these Program MISs and propose a framework to advance towards a single, Integrated Social Protection Information System (ISP/IS) that ensures interoperability with existing systems. 
